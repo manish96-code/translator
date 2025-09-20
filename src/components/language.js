@@ -1,0 +1,17 @@
+export const chooseLanguage = [
+  { id: 1, lang: "Hindi", value: "hi" },
+  { id: 2, lang: "English", value: "en" },
+  { id: 3, lang: "French", value: "fr" },
+  { id: 4, lang: "Spanish", value: "es" },
+  { id: 5, lang: "German", value: "de" },
+  { id: 6, lang: "Arabic", value: "ar" },
+  { id: 7, lang: "Chinese", value: "zh" },
+  { id: 8, lang: "Japanese", value: "ja" },
+  { id: 9, lang: "Korean", value: "ko" },
+  { id: 10, lang: "Italian", value: "it" },
+  { id: 11, lang: "Portuguese", value: "pt" },
+  { id: 12, lang: "Russian", value: "ru" },
+  { id: 13, lang: "Bengali", value: "bn" },
+  { id: 14, lang: "Urdu", value: "ur" },
+  { id: 15, lang: "Turkish", value: "tr" },
+];
